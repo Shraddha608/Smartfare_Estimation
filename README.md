@@ -245,7 +245,6 @@ SmartFare/
 ## 👩‍💻 Authors
 
 - Shraddha Sharma
-- Angelica Dhadwal
 
 ---
 
